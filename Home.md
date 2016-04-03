@@ -89,14 +89,14 @@ alt="GC Analysis" height="400" border="10" /></a>
 
 While GDP is one thing, how much wealth do employees across the world take home?  In this video we use Dex to figure this out.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=M8s-zmRM6A" target="_blank"><img src="http://img.youtube.com/vi/M8s-zmRM6A/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=7M8s-zmRM6A" target="_blank"><img src="http://img.youtube.com/vi/7M8s-zmRM6A/0.jpg" 
 alt="The Wealth of Employees" height="400" border="10" /></a>
 
 ### Visualization Tour
 
 A brief tour through a bunch of Dex visualizations.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=Gnt8y12j64" target="_blank"><img src="http://img.youtube.com/vi/Gnt8y12j64/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=-Gnt8y12j64" target="_blank"><img src="http://img.youtube.com/vi/-Gnt8y12j64/0.jpg" 
 alt="Visualization Tour" height="400" border="10" /></a>
 
 ### Leap Motion
